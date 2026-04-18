@@ -1,0 +1,43 @@
+body {
+  background-color: #f8fafc;
+}
+
+/* Header */
+h1 {
+  background-color: #0ea5e9;
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+/* Buttons */
+button {
+  background-color: #f97316;
+  color: white;
+  border-radius: 6px;
+}
+
+button:hover {
+  background-color: #ea580c;
+}
+
+/* Search box */
+.search-container {
+  background-color: #e0f2fe;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Table */
+th {
+  background-color: #0284c7;
+  color: white;
+}
+
+td {
+  background-color: #ffffff;
+}
+
+tr:nth-child(even) td {
+  background-color: #f1f5f9;
+}
